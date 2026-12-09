@@ -48,7 +48,7 @@ function DonorDashboard() {
             const token = await firebaseUser.getIdToken();
 
             const response = await fetch(
-                "http://localhost:5000/api/food/my-listings",
+                "https://nextmeal-server-wjba.onrender.com/api/food/my-listings",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -144,7 +144,7 @@ function DonorDashboard() {
 
             const token = await firebaseUser.getIdToken();
 
-            const response = await fetch("http://localhost:5000/api/food", {
+            const response = await fetch("https://nextmeal-server-wjba.onrender.com/api/food", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",

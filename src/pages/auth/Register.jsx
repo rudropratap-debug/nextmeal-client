@@ -37,7 +37,7 @@ function Register() {
 
             // 3. Save user profile in MySQL through backend
             const response = await fetch(
-                "http://localhost:5000/api/auth/register",
+                "https://nextmeal-server-wjba.onrender.com/api/auth/register",
                 {
                     method: "POST",
                     headers: {

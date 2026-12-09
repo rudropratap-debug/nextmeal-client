@@ -48,7 +48,7 @@ function OrganizationDashboard() {
             const token = await user.getIdToken();
 
             const response = await fetch(
-                "http://localhost:5000/api/food/available",
+                "https://nextmeal-server-wjba.onrender.com/api/food/available",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -82,7 +82,7 @@ function OrganizationDashboard() {
             const token = await user.getIdToken();
 
             const response = await fetch(
-                "http://localhost:5000/api/food/my-requests",
+                "https://nextmeal-server-wjba.onrender.com/api/food/my-requests",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -151,7 +151,7 @@ function OrganizationDashboard() {
             const token = await user.getIdToken();
 
             const response = await fetch(
-                `http://localhost:5000/api/food/${food.id}/request`,
+                `https://nextmeal-server-wjba.onrender.com/api/food/${food.id}/request`,
                 {
                     method: "POST",
                     headers: {

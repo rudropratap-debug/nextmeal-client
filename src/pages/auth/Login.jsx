@@ -38,7 +38,7 @@ function Login() {
             const token = await user.getIdToken();
 
             const response = await fetch(
-                "http://localhost:5000/api/auth/me",
+                "https://nextmeal-server-wjba.onrender.com/api/auth/me",
                 {
                     method: "GET",
                     headers: {

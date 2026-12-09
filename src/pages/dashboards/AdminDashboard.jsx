@@ -21,7 +21,7 @@ function AdminDashboard() {
             const token = await user.getIdToken();
 
             const response = await fetch(
-                "http://localhost:5000/api/admin/requests",
+                "https://nextmeal-server-wjba.onrender.com/api/admin/requests",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -99,7 +99,7 @@ function AdminDashboard() {
             const token = await user.getIdToken();
 
             const response = await fetch(
-                `http://localhost:5000/api/admin/requests/${id}/status`,
+                `https://nextmeal-server-wjba.onrender.com/api/admin/requests/${id}/status`,
                 {
                     method: "PATCH",
                     headers: {
